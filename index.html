@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="IsaBosk Editorial – Libros y textos escolares diseñados por especialistas para nivel Inicial, Primaria y Secundaria en Bolivia. Bitextos, Artes Plásticas, Lecturas, Razonamiento y más.">
+  <meta name="keywords" content="editorial educativa, libros escolares, textos escolares, IsaBosk, primaria, secundaria, El Alto, Bolivia, artes plásticas, lecturas, razonamiento, bitextos">
+  <meta name="author" content="IsaBosk Editorial">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title"       content="IsaBosk Editorial | Materiales Educativos de Calidad">
+  <meta property="og:description" content="Libros y textos escolares diseñados por especialistas para Inicial, Primaria y Secundaria en Bolivia.">
+  <meta property="og:type"        content="website">
+  <meta property="og:locale"      content="es_BO">
+  <meta property="og:url"         content="https://isabosk.com/">
+  <meta property="og:image"       content="https://isabosk.com/images/logo/logo.png">
+  <meta property="og:image:alt"   content="IsaBosk Editorial logo">
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:title"       content="IsaBosk Editorial | Materiales Educativos">
+  <meta name="twitter:description" content="Libros y textos escolares para Inicial, Primaria y Secundaria en Bolivia.">
+  <meta name="twitter:image"       content="images/logo/logo.png">
+  <title>IsaBosk Editorial | Materiales Educativos de Calidad — Bolivia</title>
+  <link rel="icon" type="image/png" href="images/logo/favicon.png">
+  <link rel="icon" type="image/svg+xml" href="images/logo/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.min.css">
+  <!-- Aplicar tema antes del primer paint para evitar flash blanco/negro -->
+  <script>
+    (function(){
+      var s = localStorage.getItem('isabosk-theme');
+      var d = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (s === 'dark' || (!s && d)) document.documentElement.classList.add('dark');
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#inicio" class="nav-logo">
+        <img src="images/logo/logo.png" alt="IsaBosk Editorial" class="logo-img">
+      </a>
+
+      <ul class="nav-menu" id="navMenu" role="menubar">
+        <li role="none"><a href="#inicio" class="nav-link" role="menuitem">Inicio</a></li>
+        <li role="none"><a href="#quienes-somos" class="nav-link" role="menuitem">Quiénes Somos</a></li>
+        <li class="nav-dropdown" role="none">
+          <a href="#textos" class="nav-link nav-link--has-arrow" role="menuitem" aria-haspopup="true">
+            Textos
+            <svg width="11" height="7" viewBox="0 0 11 7" fill="none" aria-hidden="true">
+              <path d="M1 1l4.5 4.5L10 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <ul class="dropdown-menu" role="menu">
+            <li role="none"><a href="#textos" data-category="inicial"          class="dropdown-link" role="menuitem">Inicial</a></li>
+            <li role="none"><a href="#textos" data-category="bitextos"         class="dropdown-link" role="menuitem">Bitextos</a></li>
+            <li role="none"><a href="#textos" data-category="artes_plasticas"  class="dropdown-link" role="menuitem">Artes Plásticas</a></li>
+            <li role="none"><a href="#textos" data-category="lecturas"         class="dropdown-link" role="menuitem">Lecturas</a></li>
+            <li role="none"><a href="#textos" data-category="razonamiento"     class="dropdown-link" role="menuitem">Razonamiento</a></li>
+            <li role="none"><a href="#textos" data-category="artes_secundaria" class="dropdown-link" role="menuitem">A. Plásticas Secundaria</a></li>
+          </ul>
+        </li>
+        <li role="none"><a href="#catalogos" class="nav-link" role="menuitem">Catálogos</a></li>
+        <li role="none"><a href="#contacto" class="nav-link nav-link--cta" role="menuitem">Contacto</a></li>
+      </ul>
+
+      <!-- Modo oscuro — visible siempre (desktop + mobile junto al hamburger) -->
+      <button class="theme-btn" id="themeToggle" aria-label="Activar modo oscuro" title="Cambiar modo claro/oscuro">
+        <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+        <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="5"/>
+          <line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+          <line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+        </svg>
+      </button>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+      <div class="hero-bg-shape" aria-hidden="true"></div>
+      <div class="hero-content">
+        <div class="hero-text">
+          <p class="eyebrow">Editorial IsaBosk</p>
+          <h1 class="hero-title">
+            Materiales educativos<br>que <em class="text-accent">inspiran</em>
+          </h1>
+          <p class="hero-subtitle">
+            Libros y textos escolares diseñados para potenciar el aprendizaje desde nivel inicial hasta secundaria.
+          </p>
+          <div class="hero-actions">
+            <a href="#catalogos" class="btn btn--primary">Ver Catálogos</a>
+            <a href="#quienes-somos" class="btn btn--outline">Conocernos</a>
+          </div>
+        </div>
+        <div class="hero-visual" id="heroVisual" aria-hidden="true">
+          <!-- Book covers injected by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- HIGHLIGHTS BAR -->
+    <div class="highlights-bar" aria-label="Estadísticas">
+      <div class="container">
+        <div class="highlights-grid">
+          <div class="highlight-item">
+            <span class="highlight-num">6</span>
+            <span class="highlight-label">Colecciones</span>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-num">35+</span>
+            <span class="highlight-label">Títulos disponibles</span>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-num">Inicial</span>
+            <span class="highlight-label">hasta Secundaria</span>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-num">100%</span>
+            <span class="highlight-label">Diseño educativo</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- QUIÉNES SOMOS -->
+    <section id="quienes-somos" class="section">
+      <div class="container">
+        <div class="about-layout">
+          <div class="about-text">
+            <p class="eyebrow">Nuestra historia</p>
+            <h2 class="section-title">Quiénes Somos</h2>
+            <p class="about-desc">
+              IsaBosk es una editorial educativa comprometida con la calidad y la innovación en los materiales de enseñanza. Desde nuestra fundación, trabajamos para crear recursos pedagógicos que acompañen a docentes y alumnos a lo largo de su trayecto escolar.
+            </p>
+            <p class="about-desc">
+              Nuestros textos están diseñados por especialistas en educación, con contenidos actualizados y propuestas didácticas que favorecen el aprendizaje significativo en todas las etapas formativas.
+            </p>
+            <ul class="values-list">
+              <li class="value-item">
+                <span class="value-icon" aria-hidden="true">✦</span>
+                <div>
+                  <h3 class="value-title">Calidad editorial</h3>
+                  <p class="value-desc">Contenidos rigurosos y materiales de alta calidad en cada publicación.</p>
+                </div>
+              </li>
+              <li class="value-item">
+                <span class="value-icon" aria-hidden="true">✦</span>
+                <div>
+                  <h3 class="value-title">Enfoque pedagógico</h3>
+                  <p class="value-desc">Diseñados y revisados por especialistas en educación.</p>
+                </div>
+              </li>
+              <li class="value-item">
+                <span class="value-icon" aria-hidden="true">✦</span>
+                <div>
+                  <h3 class="value-title">Cobertura completa</h3>
+                  <p class="value-desc">Desde nivel inicial hasta secundaria, con materiales para cada etapa.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div class="about-visual" id="aboutVisual" aria-hidden="true">
+            <!-- Razonamiento covers injected by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEXTOS -->
+    <section id="textos" class="section section--light">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow">Explorar por categoría</p>
+          <h2 class="section-title">Textos</h2>
+          <p class="section-sub">Colección completa para primaria (Inicial a 6°) y Artes Plásticas para secundaria. Usá las pestañas para explorar por categoría.</p>
+        </header>
+        <nav class="category-tabs" id="categoryTabs" aria-label="Categorías de textos">
+          <!-- Tabs injected by JS -->
+        </nav>
+        <div class="books-grid" id="booksGrid" aria-live="polite">
+          <!-- Books injected by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- CATÁLOGOS -->
+    <section id="catalogos" class="section">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow">Nuestra selección</p>
+          <h2 class="section-title">Catálogos</h2>
+          <p class="section-sub">Una selección de nuestros materiales educativos más destacados para todas las edades.</p>
+        </header>
+        <div class="catalog-grid" id="catalogGrid">
+          <!-- Injected by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- UBICACIÓN -->
+    <section id="ubicacion" class="section section--light">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow">Encuéntranos</p>
+          <h2 class="section-title">¿Dónde estamos?</h2>
+        </header>
+        <div class="location-layout">
+          <div class="location-info">
+            <p class="location-desc">
+              Nos encontramos sobre la <strong>Avenida Km 7 del Aeropuerto</strong>, final calle 3, a una cuadra bajando de la Distrital de El Alto.
+            </p>
+            <p class="location-desc">
+              Contáctanos o escríbenos al número: <strong class="location-phone">70644371</strong>
+            </p>
+          </div>
+          <div class="location-map">
+            <iframe
+              src="https://maps.google.com/maps?q=Editorial+IsaBosk+El+Alto+Bolivia&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              width="100%" height="380" style="border:0;" loading="lazy"
+              allowfullscreen referrerpolicy="no-referrer-when-downgrade"
+              title="Ubicación de IsaBosk Editorial en El Alto, Bolivia">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="section section--dark">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-info">
+            <p class="eyebrow eyebrow--light">Hablemos</p>
+            <h2 class="section-title section-title--light">Contacto</h2>
+            <p class="contact-desc">
+              ¿Eres docente, institución educativa o distribuidor? Contáctanos y te asesoraremos sobre nuestros materiales.
+            </p>
+            <ul class="contact-details">
+              <li class="contact-item">
+                <span class="contact-icon" aria-hidden="true">✉</span>
+                <span>editorial@isabosk.com</span>
+              </li>
+              <li class="contact-item">
+                <span class="contact-icon" aria-hidden="true">☎</span>
+                <span>70644371</span>
+              </li>
+            </ul>
+          </div>
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name" class="form-label">Nombre completo</label>
+              <input type="text" id="name" name="name" class="form-input" placeholder="Tu nombre" required autocomplete="name">
+            </div>
+            <div class="form-group">
+              <label for="email" class="form-label">Correo electrónico</label>
+              <input type="email" id="email" name="email" class="form-input" placeholder="tu@email.com" required autocomplete="email">
+            </div>
+            <div class="form-group">
+              <label for="message" class="form-label">Mensaje</label>
+              <textarea id="message" name="message" class="form-input form-textarea" placeholder="¿En qué podemos ayudarte?" rows="4" required></textarea>
+            </div>
+            <!-- Honeypot antispam: invisible para humanos, los bots lo rellenan -->
+            <div class="hp-field" aria-hidden="true">
+              <label for="hp_url">URL</label>
+              <input type="text" id="hp_url" name="website" tabindex="-1" autocomplete="off">
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full" id="submitBtn">
+              <span class="btn-text">Enviar mensaje</span>
+              <span class="btn-spinner" aria-hidden="true"></span>
+            </button>
+            <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="images/logo/logo.png" alt="IsaBosk Editorial" class="footer-logo">
+          <p class="footer-tagline">Materiales educativos que inspiran.</p>
+        </div>        
+        <nav class="footer-nav" aria-label="Pie de página">
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#quienes-somos">Quiénes Somos</a></li>
+            <li><a href="#textos">Textos</a></li>
+            <li><a href="#catalogos">Catálogos</a></li>
+            <li><a href="#ubicacion">Ubicación</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom" style="color: aliceblue;">
+        <p>© <span id="footerYear"></span> IsaBosk Editorial. Todos los derechos reservados. | Web hecho por <a href="" style="color: rgb(13, 130, 233);">ManiSoft</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL -->
+  <div class="modal-overlay" id="modalOverlay" aria-modal="true" role="dialog" aria-labelledby="modalTitle">
+    <div class="modal" role="document">
+      <button class="modal-close" id="modalClose" aria-label="Cerrar">&times;</button>
+      <div class="modal-inner">
+        <div class="modal-img-wrap">
+          <img id="modalImage" src="" alt="" class="modal-img">
+        </div>
+        <div class="modal-body">
+          <p class="modal-eyebrow" id="modalEyebrow"></p>
+          <h3 class="modal-title" id="modalTitle"></h3>
+          <p class="modal-desc" id="modalDesc"></p>
+          <a href="#contacto" class="btn btn--primary modal-cta" id="modalCta">Solicitar información</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.min.js"></script>
+</body>
+</html>
